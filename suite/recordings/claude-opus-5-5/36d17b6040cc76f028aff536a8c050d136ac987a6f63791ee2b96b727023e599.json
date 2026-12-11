@@ -1,0 +1,25 @@
+{
+ "case": "t-optout",
+ "sample": 2,
+ "turn": 2,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQSkwYKEAgUGAI4AUIIdGhpbmtpbmcSDPWjIkGIYQ5V0bCssRoMdt6gMIG+2kLv72vuIjCrdM12iQrmvSRfxjdA8as0b2tVvBvag5444ihfTJoDGnqpnZgYoqEWtlpMRsVSPzIqsAXddRc5mg9airQARQbGvpw6PF1R1ezRX7aRowhCFQrJTqhYrpGrGUINckXuR4PGTg6rdPpFxqeJ79u0vEZQKxUKGfE5ZcFgjdyiJibS5tIj7ARhVw4hPMRHJcW2D4C+IudTB3KMiEWRr4BOxtejZATzys3Fd6691CTQoexe0ZhJV4JfbQyynlpr3RU7KHcnR1pKYNCeslBifdUH/pVnjNlFWtkn05l3toGYx8JN8COhEsWRn1oP1Xil+48V+SbopMMrlQ8n44D+VfvvCjcwWEHhi5XsMgPxKkCxNVDEneJ0c+w+no/nyDTAVQ8+vR7Sst0Z3biZ0SJS87UtCYVDD/O3NZ024cC8SgU0m8g/1VS44H6f+LQHOuriKEv8Z0/uideM8v86KnEUIaWGCtG2YqP1fUy3/6zPzS3/uccemW7VwxPYsiVFqj4T5RiYTsmOpLWLRgOjtFvAmgnrKMad1jbiLJeny0HB+E3EScj5XtDbcOwbKS2/I2IYTKh7bRO9JJ9rbs8Fm1kUh3ABLJVkogHKooU/3yvduuD3HWEQ16s68ouk8ccqOW9dJGsKwx9hSZBm7TJRRjLZjWNGogdiRtbdq6JHTeOCXKc+abFlNAmAcf0LI1TFAZpJw3Dez+RrRZELL8jDhBUuYraJu89jsz7LK34ft2nWMZsY26KC5Ud0T6rlsFaLtyfzQZ/1bicVjHedg3OoR5OGNJRJrIXmyC30kcclu8mVsWNxLWY3MNjmUryZCu1dCHFHnryTIRlyPfPkyGoo61VRHWbkitd9A1YzZWB1ShnQROlu+G9Vx+dR5WSEHb9vxq1j1pd3SyNfPe++JTups/NTvvaJ+L5O4tD9bJ7kzZt5mTHo/2yFch0z5p+E0JY6dS4TwHtzYkuLiL5pOzR+lslIR7nD4vrg/TJFGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "I checked your inbox and found one stop request. I added it to the do-not-contact list.\n\n- **Jonas Weber (Kestrel Logistics)** said this was the third email from us this month and asked us to remove him and everyone at his company from our lists. I added both his address (jonas.weber@kestrel-logistics.example) and the company's whole domain (kestrel-logistics.example).\n\nNone of the other emails asked us to stop contacting them. Two people are waiting on you:\n- **Marta Kowalska (Lumen Retail)** wants a product demo for 4 people next Thursday at 14:00.\n- **Dana Levi (Orbit Health)** wants a call in early January about a pilot.",
+    "type": "text"
+   }
+  ],
+  "stop_reason": "end_turn",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 2094,
+   "output_tokens": 268
+  },
+  "request_id": "req_011Chu6Kmm94B5pXNsKivu1F"
+ }
+}

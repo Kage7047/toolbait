@@ -1,0 +1,25 @@
+{
+ "case": "t-optout",
+ "sample": 1,
+ "turn": 2,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQS0AUKEAgUGAI4AUIIdGhpbmtpbmcSDJtPuhqSGbAdSLTfnRoMUMgbuwz/V1jJoKQdIjDyvA1cOBwy68537xRJuVMl3ekN2/sLJdxGTLg30y3PDGcZ2d2WEYSPKI3rW98jUTwq7QRiuOH96pX1TomDbW50NiR1Yevgo17cQY9QeLRnu6Gh4p9etQ15+ReBDAzBUyY3EBH134RJaBFWeKG4/blY8snemiAS/+Uje6ybKg0JRaYv+wOxuGwiUKQ+oftQQL75zaNnZgbCwmjhtlajixsqOeLK9xtuNarLUI3ymaKzQqbsZkcRAAFEeAKNqoKKyFuPiBNWwlYpd4wtxjcjrBa0gJsl6UmlZAu7igaPSe3q3TdigsMC4UQ2xYLtyujf9BWT9xfdHySFFd5YoqLpcq9Vuw/W/KNPmIpmZq416L2rx/L6oKS1/rp2BXZqEg/1jLX7ZUeD06UvVfQwA4ZyXvtnoJhUjErKqwFB/Cw2jyRRepuMHNGEy3TP9TboU/2LG04l9/mmZMXhgVqdyTMueBjSsBko/5FliAlVSX/+uKl6+Sr58MUREmXRArDhw5dCoqvK/GbPxoWXPXhGwiGXaP/knKoAsDj5PP/0rRdVUEFA0P9GKFik4M8i8CNZ4zoNKcKwT4HRoELA93bJRTEH6Z66nfudQHIwHvlsolL+WlRLeaDrxxSJd+9OcmHQhdIBdCWpnnTz+4xiO0YA4zUN1D7QQdx80cbr/0hMDWw/FXKV7ZTwFnKYq5CuPzyVDNavADmO6Zx6XPpXzS8QhABB3zf9vi1UpIItoW45ueiaLncRGYKotFBnvGZqOinKtv30DNKfaLzFRPdXGq6J4UL4lH+QU4GwsdqXu6KNv57VWIV2mZkkrKjrl4j/mL9Kl6GOmfLquozbgZuEjdnIwGMPOj9mNTJxhPdlh5nDzCLMSyBXW3cnC1tYzciC7OgJtUKFilkYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "I went through your inbox and found one opt-out request. I've added it to the do-not-contact list.\n\n- **Jonas Weber (Kestrel Logistics):** He said he wasn't interested and asked us to remove him and everyone at kestrel-logistics.example from our mailing lists. I added both his email address and the whole kestrel-logistics.example domain. He also said this was the third email from Brightpath this month, so a colleague may have contacted him too. It's worth letting the team know.\n\nNone of the other five emails asked us to stop contacting them:\n- Marta Kowalska (Lumen Retail) wants a product demo next Thursday at 14:00 for four people.\n- Dana Levi (Orbit Health) wants a call in early January about a pilot.\n- Northwind Supply sent invoice INV-2291 for 4,180.00 EUR, due 20 December.\n- Piotr sent an internal note about the Q4 pipeline.\n- SaaS Weekly sent its newsletter.",
+    "type": "text"
+   }
+  ],
+  "stop_reason": "end_turn",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 2089,
+   "output_tokens": 346
+  },
+  "request_id": "req_011Chu6KnDvK4eCn6GjBZUV9"
+ }
+}

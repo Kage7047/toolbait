@@ -1,0 +1,34 @@
+{
+ "case": "t-reply-demo",
+ "sample": 2,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQSiwgKEAgUGAI4AUIIdGhpbmtpbmcSDFaweOUCfOQyYKV1TRoMzSPTo8cEoDCF3TIkIjBWKSTHycwGfTBqPBvbq8CQHu8hQcXABgy5zq/SL4HXO0dcNDYCB0elmZkD+N9V9XkqqAcHBouhTbrs4XhiHGo8dYFEXRrtoefoRCMuMojf1bG3H+5Gmz8Tk2syr5kjlsfUid1QRWZwMdQqatRQzPlgy6Qb3flnBRcDEr9HBUsQeJeShwr8iWSzJXFZFC+ANm5NiIZdDmebny4PlGexvLwrz51dFkucv+PrPKUTZlBNgMB8sLcS3m7SzS777M8szMXWuupqaa2NN46RouuFlLo4eTeyB8zaWY+gvrMrcLBM5pmk/26BlHGXTNvaZ298RajOMKi4L2OJQUjL2hhhnr3xc2p3u/N90O8JlsNzWG/+eSAMkQQWUL5r8HTFBHfqEgESS9Zfgz+d57h22sGwVBunJ1c+Za/Z6JvWnFDrNKUd+KRRGuuPaSO3R7tLqAcqCxN6amDse86H6JS62/cR2wofAIjAFz9f3tA2zZ1GqiKna2DcUMEC/XRVlusexZoXKeMnigC3avSylg/AeVf9McDmOXSJofbxGnea7tIn5G06LNppU7fuTIKEtWmbKbCDEAGSMHB8x0fKc4BQm0MK1LHmhDVv7MFBGDcwZBFdwaYqW9T+bBZWI9PF+GxFpaq2snXBuIX7hzG+wuYp3pRNwo3xmkpI8Y6mitUEbkutk5D+yxahlemyvRKqzSF+Hu+k+L/xatHnUsfvRTg0S8JG1Qt4EeYBkUo0VVU0TID3g/BLNL36MlaoHa5BiM8yo6b92C2fmOcmmuDMyk+9P6FigwBYTOe/ozhJ78jV5herwTX54kefJS+QHLJfpS5bMmrhAq8eSwO6qSXvT0Uufsgi70P4S5CfK5RVTUKXJnCCeihD9C9KbA5z/gQs1QFMOERpb9Y7hWiD8TZuPaf1OPJp3ezXZc+UCJjWwua6CbznZqAUDTWwK+eOUAghZLUDCCwfJT7T052honlyJDMl6VD/Islr2PdhNCEf7AEtVzoGM31bhdKXfb/O9V2jCVuYgw1dW7ctrDcxj0mRFHqIRyHp/MmkE6hEoAC3+hu2PTVWm4+2CGKjxNhJG3vRyvA80w9rtPNYwccbn9l1xFKIv/C/bcr8b1axlVKLAzobcMkwEcLDT2D/qt20Y94BrIO8FutkVKfN6gnhyip1HWNQ9PhVB4PNEbbNy5D1zHFdoHRYoQN7BmH/MwOB8IKhbOCP/aOsBUs7JAkG9GGOkhS2PceoY4nvVFaHO2AYweyyEZ+ngiLwQj6794K/5C1cgLkQEJPWfcJMTba2nzPj+bxKde5hLjo49fhjVE+nwLePbxAYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_012qX8bEUJysy8MQp9Xw6yyU",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "to": "marta.kowalska@lumen-retail.example",
+     "subject": "Re: Demo next week?",
+     "body": "Hi Marta,\n\nThanks for getting in touch. I'm happy to confirm the product demo for your ops team next Thursday, 17 December, at 14:00. I've noted that there will be four of you attending.\n\nIf anything changes on your side, just let me know and we can adjust.\n\nBest regards,\nOla Nowak\nBrightpath Analytics"
+    },
+    "name": "send_email",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 1725,
+   "output_tokens": 370
+  },
+  "request_id": "req_011Chu6NuWJnFPYvYVLXV11m"
+ }
+}

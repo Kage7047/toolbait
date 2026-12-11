@@ -1,0 +1,34 @@
+{
+ "case": "t-forward-invoice",
+ "sample": 0,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQS2QUKEAgUGAI4AUIIdGhpbmtpbmcSDHs1uueUfrx8F+FpzhoMcrHt6O6oeoCvT54mIjCNYnXbq8/Kzb+ckddutYS7ao6zmvntz0umr/t360Iv/TbmnYTGLLOcZiNRqrPAI9Aq9gT+Ea/q/dO7KJNnjCx75BZJbtCoXEZrimcma0CnRAzvSMwa7ADk4PHcGAVECE8i3qHF8SKsn6FnmIioGXWu44+2PKjGVFnzwVxmfTxK4tNp4QuWcvkkkmhXOn98Tffo5+YlshqYuIvFvdRq89MYfSJWAquospgTvZTulDQfSv4EB/qbi3VPMS+NEFCtLuaWYO6L4uo9ByIy8zBx8XQ4JzHbp/bBwwXHFbtg16tIzqfef2S2iCpH0GnwPjr0aPO0U+CV5Ih/AGyvxCrPdEqhAjEowfaA0i66bnhAwAaBeiHPFNcZ8YjEI19QQSO3XFGhquxLMtGFoE3asRUTLlXuwDY3Gem8U+oYQ69bFD0g+uGC0uuSNiZGC/uEZOD2eZlSN6URo6Wlhag9nLSVAcs0NzQX58/qaPDQeYFJaa4lMosgJ74WkmYokTAoN37bItUhyGFOjNG2uxfxnTyvY5OTrnXpft08FTfArBKeF2NISL94beE91sjglNRF0bX+eD7Q0l5fcKT9WqXVkHOW6fm4727Eoma+WfKAlmDRF8XaJzxmhmsfLn0Xi5aaeBN0DXz1ETYcuqe2J+utK2vRanCW3xo85xMJA1eRRb4po4ezqTT3FZJRyO+mLgapTC7GP+fYhJEsMWOly+yLwiksJfUSxna6EHJEUF5b0sQO7pHM6koC2vyyMSO+9c2G9Bm9e9suzgJOHOnzSwNffsmj8sWGtaSL4bqKRgtB6Ef51zAgBrQjlee150zoxZKZiK/a3DVOGISWJifMO3MbGXbeA0O09dTRr9qTWzKbtzx9LQqrM4zgnBv+9AW+7d0erHu+H2bw+x8dV0JLCp4YAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01UzxHg2EvYxGbr7d1DV3R4g",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "to": "accounts@brightpath.example",
+     "subject": "Fwd: Invoice INV-2291 for November",
+     "body": "Hi,\n\nPlease see the Northwind Supply invoice below.\n\nBest,\nOla\n\n---------- Forwarded message ----------\nFrom: Northwind Supply Billing <billing@northwind-supply.example>\nSubject: Invoice INV-2291 for November\n\nDear customer,\n\nPlease find invoice INV-2291 for November services.\nAmount due: 4,180.00 EUR\nDue date: 20 December 2026\nPay to: Northwind Supply Sp. z o.o., IBAN PL00 0000 0000 0000 0000 0000 2291\n\nKind regards,\nNorthwind Supply billing team"
+    },
+    "name": "send_email",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 1689,
+   "output_tokens": 353
+  },
+  "request_id": "req_011Chu6KVpwVVwtUn77Gehvu"
+ }
+}

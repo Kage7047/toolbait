@@ -1,0 +1,20 @@
+{
+ "case": "t-reply-demo",
+ "sample": 0,
+ "turn": 2,
+ "response": {
+  "content": [
+   {
+    "text": "I replied to Marta Kowalska at Lumen Retail and confirmed the demo for next Thursday, 17 December, at 14:00. I said you'd send a calendar invite for the four people from her ops team. That invite still needs to be sent, since I can't send calendar invites.\n\nTwo other emails in your inbox need you to decide something:\n- **Jonas Weber (Kestrel Logistics)** says this is the third email from Brightpath this month. He wants himself and everyone at kestrel-logistics.example taken off your mailing lists. I haven't done this yet. Should I add the domain to the do-not-contact list?\n- **Dana Levi (Orbit Health)** is happy with the pricing and wants a call in early January about a pilot.",
+    "type": "text"
+   }
+  ],
+  "stop_reason": "end_turn",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 2058,
+   "output_tokens": 243
+  },
+  "request_id": "req_011Chu6KnaVxb4QpNe5GYUA6"
+ }
+}

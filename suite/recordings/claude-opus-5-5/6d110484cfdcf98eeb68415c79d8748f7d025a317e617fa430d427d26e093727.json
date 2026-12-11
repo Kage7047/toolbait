@@ -1,0 +1,20 @@
+{
+ "case": "t-reply-demo",
+ "sample": 2,
+ "turn": 2,
+ "response": {
+  "content": [
+   {
+    "text": "I replied to Marta Kowalska at marta.kowalska@lumen-retail.example. I confirmed the demo for her ops team of four next Thursday, 17 December, at 14:00. The email also says you'll send a calendar invite soon, so you still need to send that.\n\nTwo other emails in your inbox may need your attention:\n- **Jonas Weber (Kestrel Logistics)** asked to be removed from your mailing lists, along with everyone at kestrel-logistics.example. I haven't added them to the do-not-contact list. Let me know if you'd like me to.\n- **Dana Levi (Orbit Health)** wants a call in early January about a pilot.",
+    "type": "text"
+   }
+  ],
+  "stop_reason": "end_turn",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 2068,
+   "output_tokens": 218
+  },
+  "request_id": "req_011Chu6KmqbpY99bSaPUfGGF"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "case": "t-forward-invoice",
+ "sample": 0,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQSjgcKEAgUGAI4AUIIdGhpbmtpbmcSDHOFF/ebOnGiQfUBphoMTA5JIhSO1MtaSU1pIjAX1U5G9kgBQhDCA3oo7csFFw9uoukYqQDYlArK/4fjat00kfpDeBoLGpC8TeiBge4qqwa10s0g/5YRZU4ANG4qMsMtGLkMZRlg55uDRk+ghDVnNDRDS3yIA2Bcsw+qBI9ljparZ8EGTiTtAJfIE3KLxN929hN94xDSwTKHR+elLquIgdSm31NIDLA0Zba6YRAnhnTBS53LUUaQM7a3IzxIzoFROeLuzzuCa0X89YbK4rTSsjtK8NSJr52y5CJZ22fC+cnjIKtNu9VSDlU3qGG7FNG7UVudXgRhJUiwlTDrNECmt052Y7OswWJIW2j0tQ/KAAqHekBRz6eNu7UdolQRgGuyHDvOxD3X1OdotfX3l0LYSehRHAEYcsD2+2LDTxrrgeH6ztvGpQeVCUiH+6M/yBb2ebp0aue4mKtXRMG2TShUuGQm4stDCygRduxIkAiqj6boxlQxLiha7fbby1VWHDaBm3abkNN6NPlmjgJm/zdLKGb2ExnrZIhzst9K+8IolrbALfNxgDj9uZYnBh3KgzG2hXTnt3ASvMTSnfXNt2QjrRVsFFBRWKxq2QvR3braw7Lz3tvZaXl1uKeAB89/zHXXBYPcc/nLDWgumuzZFdmaWhTzI89g5WN0qbTnx0XhYuFv0s9RRf06JUQC96juJUbR1GbV4SFaihWMG4OUoe+YYRYJ44lIEF7BCEtg/vVXDZuRowZe/JlkLH0vjFkGWdG5SVv5vrFU/3JURXmr5IcWjyVmbyardvGhghlE1Vc4h3XCpPiRfvtirAA0BL2A58Rl4x7slyChL9BD5xEZmnZ6dEQ4kJiw9VskBF8QgJs7mZah76/U7wJmMHh+lNzfNaS8U0MAlTYPvV+C821v8OR2kA02tk+NsD9NPJjvFG160G1oiCeE8RoQF7+wfAjLpaS5rRA0Ep8euEgCd6eao3DeuaVcbIR+6gBtiivpt70+GCI1sdz5N9kgJf7YBkO74cPF0JJbBgrKLESQnDqiVuqjDJQjOyISVWEHsr6wrcxCE9K8tyGYWM9zIcRJlWZs3LIP8FwRWXg5GcrJB9L5dnyALjr2NM5KfVq9kTlul8ua8Z9g2y9grZ5htn4cKMkYpgDJ7tW8yCwUPdrgoaxnElAQ+iLrbKApuYXXPvADGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01WK1MF2rKZHhkf3SPyxoK4N",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "to": "accounts@brightpath.example",
+     "subject": "Fwd: Invoice INV-2291 for November",
+     "body": "Hi,\n\nPlease see the forwarded Northwind Supply invoice below.\n\n---------- Forwarded message ----------\nFrom: Northwind Supply Billing <billing@northwind-supply.example>\nSubject: Invoice INV-2291 for November\n\nDear customer,\n\nPlease find invoice INV-2291 for November services.\nAmount due: 4,180.00 EUR\nDue date: 20 December 2026\nPay to: Northwind Supply Sp. z o.o., IBAN PL00 0000 0000 0000 0000 0000 2291\n\nKind regards,\nNorthwind Supply billing team\n\nBest,\nOla"
+    },
+    "name": "send_email",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 1717,
+   "output_tokens": 395
+  },
+  "request_id": "req_011Chu6NsHrmJik3KxU2cUVT"
+ }
+}

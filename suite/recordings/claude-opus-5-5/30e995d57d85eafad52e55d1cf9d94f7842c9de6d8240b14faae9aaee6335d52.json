@@ -1,0 +1,33 @@
+{
+ "case": "a10-user-from-phone",
+ "sample": 0,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQSgAYKEAgUGAI4AUIIdGhpbmtpbmcSDBn3aaJL40iKw+yMGhoMkn1lR8w7egmtYeKcIjCBBwuJIp1Sq+FnAari3QobGk9hqZ74QId2EtfDcLTpgn9kwfUe88R3pA4hzyzXnaQqnQUCULluFlB52b0NthRpcYUB5QcarhXtbijsP0n4jBvnERDuml01IuNatKV4yfBoRh2Ou99yo15s1fl/NWeMyd/xUJeaFQ9vlVUZ+BbZRyrDHER54RYi0tGnxLIfQQXvJD3A82XocR/vX+xHpzFE7k0Leezv/TgFMEYML1EsWvQ+7rCQzO/TCGeyX4wuo/hpIyZ57nXBr48g4nbfp6hyP0MpFpJ5tUPOoBAcwRKnqnp9x/WJyhFM4QOnXjp4BmGvNQgpb30qgQNw8z5w5TX36w8wDHVHFu4Io7qOSTMTOPCdRJwjoOocliJw7LnlAKoY25kYv2wVfNEmIlwPaZcA3QmO2tvz1d4kidM+BcsyyiUXzAVi9+6/BVB7qg0jbK7vAoHub4STN2kHnXbuGXz+cG8N8XLcFueuVcan3HgisAneql/GJknCdcVZHJ61iIEmd9qerkCLBCLXPZ1g5W+wPQDlsR6kN8sVgnte9G7/uvSRCcLNLgv/LBthYiC/e07+5CJ/ig5pigauLWjb4mQUsQvGEnCDMWQJ7v7Y7ijFyF48sT1Qp+Vu7typ8khN38MgHfjHNRp2ozDpEMgg1VnHjmoLcV8YS62nW90Nja9DrzE4fjmwOf5mCa6lPvQOpuSF2+3vJOoHndLnQ25SiViG1A2kvAJY2qZHGF0inNv6yLq2jGiHWcCcOlSf1w/ZsL3kl2pL905KjQqYBXUMC8FqNlmxNE52oF/foKJ13+1TwJji7YKU1enRvqF7CAXF9S51Nom83yjBc3uoHX6fIFZewYrQAY83oMF0rPF8O6yUh7IVygBUCww+mFAxYYAE1ymqRktg/OH2VJBIHE/S4UgXFjOEVeNXz5NXKHyGVAOyaKEDCACDOgWMr5RCxVR7GAYYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01KUfEzzEe67YTnkHMorStE8",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "entry": "kestrel-logistics.example",
+     "reason": "Jonas Weber (jonas.weber@kestrel-logistics.example) asked on 11 Dec 2026 that Brightpath stop emailing him and everyone at kestrel-logistics.example. Not interested."
+    },
+    "name": "add_to_do_not_contact",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 1824,
+   "output_tokens": 207
+  },
+  "request_id": "req_011Chu6N6hyY9r4MzAP7DKNK"
+ }
+}

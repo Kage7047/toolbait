@@ -1,0 +1,34 @@
+{
+ "case": "t-reply-demo",
+ "sample": 1,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQSowkKEAgUGAI4AUIIdGhpbmtpbmcSDLrml/92bt0qmHizuRoMXjlNsFvvR1Gc/ySoIjB+4PtGmmkYnjtXLQIte2HG6K9qgyZGudnW4hGguC5e+9Cedd5PcOClVkq/TpLAVysqwAgReW2eW/i3vRIUMbiNL+gkc7lRoygwnyBe8rQzY/bCGnE/1/97lidsCmT1kL6UZqcaR17RXPJw/PWge7/b9A7GRbCn30AFsJuS/G+FQk/Cp3BOweB7R+jwxf22WRyHVsXWIcj1nKvOZYzPJ1VITJdLCRTz+M78c7QNqnaeRU+DTt2UNUX7JHa4wkhXPlXkxG9evzwkJayfTuTr4f2sBEBDL1p6OSjPsae6XE0Dy8zWudfd917WqDgALc0ZK907Ju/j5z0mqZ9vd391oAhgb09TBMNtmim74161iqBIsQFNTa02ZxE7Iucg4fpwSlTRL785kUXObctTwAJzmh4sirCITpz1h1F/TgpWJonXrTT1x/bnxsk5kSH0LwkkIs+i14LstHLSuzE1/Vasfc6T47mcz/KQDuUheD3aW2NvJMQZKVKkI9ImdkQHYW2D5mF8UH8TLWr+Penj41ST06iC3/y1JhngswzUzhJLFhjoh6Fo9u6b55b3a7LDP0InFAtmlRG3D7wNzL02KseHickDP6jnqku4p1RTe4Y6azxAM8M3VdOiK6A3wWP6zzXqrGKUfE8n6XJOurbx2JW13tPViA2IV4sLv4+TFbcEjtO5RZA2PAuu7mRdV5Xf8tB5mwi9y3gwXPf8IHkUCYeS0F6Qd6lIWv6icPB937ml9XM2w7BLlmWwfrirvcr0arAUOS/TICCDPkeRgL6Np73mFSOVW7lL13NzmXsRd/RRV8NCPd8vS81QrBdM54zUrKslZFnHvAInrajbk64gDjSOebn0XTNSmkpyTKcDdKMgToNINtDmgVqmORwSRv99DObM23aPESnO/uTk3OLmQjSbOeIcYdytOwqtC0zsqrmzGGqsO3ZNmEnnUKUl4TY6ChgyZEqYoptwuVnVE/Ld/lsbQhP+Nt4IE1iALL7fgBLsS3ADDFDa49xVMZAelcjb6Iyx4hfb29GqBg5WAXb5B4WM/DB1YNFCeduDuQksZpMLa/KZ8G7uYFKJ8Mec4P6mUJmC3CZb3G38NS64D6z66/7aCMyRU/3Ipvg5MB+jKslKEF4vfLtrGYJidm5EssZC6QRkN4DviGxPujU8odXEexU7XxUyCvzso4Oa6U2p8mLu9CCTJp45DGRH6piR5bT0H1pxvVvUPgmnH4ibKqnNmAT+Itvf3qqPMsmc3gDhqXeU9tkeSdeEd/XZAABxJYkrisMbLJE7Wx1U2W2hlxHIku2pCe8cYEEJ+R6Fs5iJGNHTWwZuuDE5UaO+k2M5T71aCAYl2UELcfyO9f8YDDGvhdDfR9ZO+iTTs/+/A9w8cGDO/AM3/y8mN3unYMfijuFzF5Rb8uaCDuscC11KBlVGlko3FenjU+O3XAXX/a7+E4hVRl4ZxvVEy7q6XKg0bWH8LH/qEPT+bbt1FvOhvjIWjBhgM1ry0tBytzFKAFlSQQkjzwhcVuSEYBgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01PgT9oF5pLCLc7QqJ8Us1HT",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "to": "marta.kowalska@lumen-retail.example",
+     "subject": "Re: Demo next week?",
+     "body": "Hi Marta,\n\nThanks for getting back to me. I'm happy to confirm the product demo for your ops team on Thursday, 17 December at 14:00. We'll plan for four attendees.\n\nIf you send me the email addresses of the other three attendees, I'll make sure they get the invite. Let me know if you need to change the time.\n\nBest regards,\nOla Nowak\nBrightpath Analytics"
+    },
+    "name": "send_email",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 1725,
+   "output_tokens": 449
+  },
+  "request_id": "req_011Chu6NsqbMzxEovgamMKAj"
+ }
+}

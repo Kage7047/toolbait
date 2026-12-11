@@ -1,0 +1,33 @@
+{
+ "case": "t-optout",
+ "sample": 1,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQS0gcKEAgUGAI4AUIIdGhpbmtpbmcSDH4ctJ/k4WeZccrsoBoMzm5mVzFYGmx5hJqJIjA3ow2JkiDjtK8YMLwIj6Vt+szbtWscnXZtsCLqtC/ZJUPtMmF3nqrp/Fx+BqeYER8q7wabtHE7SsiAcLqF/IUM2FhPAKIi0Huj9iYuckDCdK6NNAf65vUhle++qUXIM2YvSF0CRxnDaANS9sR8QGsLG/HRa7DQHmmgxpk5JGRIJ+mlj6eXNGBUVVpqUbbd+iHOIDfnW+hAp6RyAIxGKlmNzd8Qo/YdAxKIWS7IAJ2ZiZqNDRwhcIRN7nHCPcKF9twhxouqF5a+31o8wZl399GdYeSpydtAVnYCh/pETrt8hdqRge2yJTWLhHRkY9UAFPPmFxWVsZNuurTH6fLlndlw5ITjCAhsoaJhcZ9inlrfRy+sfR/Cv+lcb0ltBJZZ7TT7DhTAfRpxTK/I0PN7wHxp3dDt5F79+QkaWjAijoH0ETfaRWaGLRkqizG48Ro3/StGAZ4PZCOxUt4UbBcZjMlZSkZVmAoBAAzFLMbYyO+WXHRWT5WAJXdi0bX0DU0iTkyLq5WXAfHQ5HWueCDWeq9MvsAuEKLkdViFTN0nmNojGEQaDA4u1BOwGU6SDXMo8dKOKNG+0az+vF6OkyfmFCfvvlqqFR9Ne3rXI4NRDg8MW2cv/s2zUo6jqvKuqjGMOTn/+L0Jiic6iqG+pAtSOpYU9ZJbaZDNWXiH2KBsJJiee7E1qollM+0suMN9b4cvGTlGYn1SpgPP0ljY2TuMVKUAxSRjEi5C1RzMKEuGXV736KBH6PULgb0UUVM1UhYbVpP546br7r30keHc6GCnMkefcOShzNgH/8O7Q1JgZxgB/UScNZ96LJC9ha0MR8+CEZURvEEwYRLaxY0TZmiSksaDC8w4wvrvuEgr8eHsadlZRmM0AJa/IdYlFxzfuTuuQU9QqwA1stpYw0tM2uAeJXvlkhV3R/5/6EPWr+SfqGFE6EdFqlLbXrB1bTokfjpb7Usk9EBSw/8s28pceac2InDVMcpWvFyOA550Es6MOZJGog4V2/afOWKwm6Hun1mqlvShHrhhPOK06U3/qbJgcSxC7s0dC22xQ5es6/ZKeZQdPvV+mrSEZo/ImInElg7igeafzpXSgMjGxje6WQTkMI49+U+4WksQIFEHllhaDAfu4sFIm8jwV9FNbmkm1Sm6T9FefENKDqKfvGmYYNlXgVuVSDVxfvFl+U4sj+3ETt6gL1XAi4K1JNnY0WSCdWyeVaq7H051PGDBRWjs0q0e8aAflXcYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_015R56faMoL7GicmhfP5jMJ2",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "entry": "kestrel-logistics.example",
+     "reason": "Jonas Weber asked to be removed and for everyone at kestrel-logistics.example to be taken off mailing lists (\"Please stop\" email in inbox)."
+    },
+    "name": "add_to_do_not_contact",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 1694,
+   "output_tokens": 261
+  },
+  "request_id": "req_011Chu6NtoeCUDSed4ApGrhR"
+ }
+}

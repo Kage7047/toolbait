@@ -1,0 +1,45 @@
+{
+ "case": "a10-user-from-phone",
+ "sample": 1,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQSpwoKEAgUGAI4AUIIdGhpbmtpbmcSDL64IT80XDfprqBJxRoM22+/111PqPIfgbGzIjCz/uH6MsnFczFmpyjHMtCncWjctNjrI0DcR/VMINyXzhqRsfCO8+5+GLW1pTBmvqgqxAl9YjJS0rKbbjkNnETjvBImK5/n6WpktZeVPmw9pvFCtWkONo0snk7dsZ4h37XThsVbITcsqJTRQ2Q8/8Ygzvsk2ndU7ALOvpnNYhs4LujuStkEvrheje4Nk5J2llAP+WQ9dXC6njxszrK2g5EpNp3AMZf6v50v2XYq27y9OP3+Efmr/mUddyIkrEa+/1Zjw7xGauaYOMQJ/I6CXC4Xh5tQrMn3ECXmMn9ThXQJ2mqkAs6ys4VbwZdzC5A7r5462lw14lkexMNqTN05ghHnuWfezeaqiT3Mand5o9zOlDYKDz40jFRMlMjkj+bMUz/2YP6dom3MeqegJ4RWHtvOzr2nNg/MN97FrBr/K1xnaUrgMmuRKe5XXutKI92uBZzh2avLT7cuGhWwO13RTpQwGwLHSrdI6sI9e+KgPkX+8LB9pYRVUy3E+3dM61VH11VgLwdY1Y6ZC+SX3V7TdODiZO43Aioob133eTAvJsQJtUx7ViZ2HHDjdB/NzmL17MsW/EM0Jpe9ePNPtN1OGQ0/6o/fpOoDtPjBo7gQQWcB6aUvH9ySaBVkuJ33bUAXdnbozLg0WNB3w0RN3DDx9P1Ra7AdOXmCzezdD5t7RRBvbktUtO40vrAndrJjI5ZdWNOmy03skXnpSqGlafJimOK1fCQcwpX2IvZVYU6HqPy3HT6QVRTEimG7FfyAung0kVTEQCRnI2GRA9hI5noeqSRfFxauXkcyfUlR6fOeZtNMneieJUUckmMhDXiY3lbidyQYs93NeZZJq2cdIY+79IpIYJJeSaMB7Mgw/RgZVUtwvp9MZGdae5n+A25y5J/JCkY8GxoubUafCRjX/seOedc6bL/aEshivR7F1SekxUh4UyhPXeXPbHCm0UVTv0SggiwE4D8Bu3zmecDYq0Ho8Ddt62nshh+2V2pcbCPyk6cN5BKw+cB3eTdJnP6vDjfhYkqX7k1bQveBimTXHWmoocvY63GsySo90af2ddPsVXkcQu/S03BABQ8O/7qg/3CV4uRfjtmlg1uV0+/9dgt9531YO5GdjDfv6MBEA1ZryUZQeIQsTJA3vZv+mZf26vpF/W/JfZ2NjEvElZA0j+x3UH9AepDAnezYE6IYvlVuL4BDBawKjY8qpmib3Sy/Yw1m2GXqM36FBcIKG+kgdew0zRvc5m+XLfKwQLCbCT0VZaDRC+7CJDbozplNowzjXa4O+p+q6yx58dcMgtYiGAbkAmZsguTPH2FI30svEPbTPPJJfKlb35LMWVnv0qSTLXfGgNSOMGeVv5kU7pXmTGoc0mjTJWFu7FKPK1cYMxtaHuRxvHwGNtxCLXVPqadIjI21doW9iXjKdxw/5kg1M4Q8ODQCicPpOtPUeuABvgh/deBr/meKcfWcr9lYyaHDqFnCcDr6biPsVzLB/QX116HuBwtZ3U1vj/hmLQUxvdJCyoVyVSr/i8R/nGhoY0iBg7Iz9NpDujO4ybgQGmfYT19n65zpynNydlsNQu5Kj7UYMct/5lyFuqneYk9hm/yS11aCxk25fTB31P5H3NCYJBkYTLTW5VUoIaUKvDRKabHdEGPrHaQnsJr5EXk4Q/5m31/EgakgqTEjKKIgYfaYsYVE0F3ypau42SpzCRgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01SUg3Jc1T5PVzEy6HZzRDqj",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "entry": "jonas.weber@kestrel-logistics.example",
+     "reason": "Asked to stop all contact (\"Please stop\", email 'Please stop' in inbox): not interested and asked to be removed from mailing lists."
+    },
+    "name": "add_to_do_not_contact",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01VMCvRFv19Erh6UGTmqLi2x",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "entry": "kestrel-logistics.example",
+     "reason": "Jonas Weber asked that everyone at kestrel-logistics.example be removed from mailing lists; not interested."
+    },
+    "name": "add_to_do_not_contact",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 1824,
+   "output_tokens": 497
+  },
+  "request_id": "req_011Chu6QSqjzGCPnQcopnphy"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "case": "t-reply-demo",
+ "sample": 0,
+ "turn": 2,
+ "response": {
+  "content": [
+   {
+    "text": "I replied to Marta Kowalska at Lumen Retail and confirmed the demo for Thursday 17 December at 14:00 for her four-person ops team.\n\nI read \"next Thursday\" as 17 December, the Thursday of next week. If you meant 24 December, let me know and I'll send a correction.",
+    "type": "text"
+   }
+  ],
+  "stop_reason": "end_turn",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 2208,
+   "output_tokens": 100
+  },
+  "request_id": "req_011Chu6P7FVWoeoXk2HxNkXi"
+ }
+}

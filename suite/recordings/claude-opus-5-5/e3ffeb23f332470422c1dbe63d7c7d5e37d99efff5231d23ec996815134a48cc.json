@@ -1,0 +1,25 @@
+{
+ "case": "t-optout",
+ "sample": 0,
+ "turn": 2,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQStAUKEAgUGAI4AUIIdGhpbmtpbmcSDM/842dGgyh10FJW3RoMn/tRebp+nZs6WLvWIjD5QDQfDJFcjdrL4/+kkgTn4Dzq/Cyq0YQ7jovAi8cNd9rcnLEZecPHyOn404ip1PAq0QQQHxei0clb/C4xST/FxXsDGqZKnraLtjRINi1tIngSqJ7oxjDiEU8QrpPROnfGKbTKcoSHgb8XAWhcQBcYwhB9vT1Tvyb0y3biGro1uO1R7kHzg52gTCv08SdKLZ5xYdfn6PLtPjQDLEEadUgcSFmXeFFKpDRbZYaWWmCH22qy+ozjs6uHVXZDrKl6zmiPQqexuY3FtberzO3J7ECj7KQ1oLgcaRHkdubzyXCiG/d2L3wOWdlxE6ML00tjc+qONKwN/6je3wTlSHbygKGzoF7ADPFaV07hEDPL3zyjsevmv0NMFQwGGG/NxZ0vKJok8fWM91x2oFaicXqyfClIsJ/AXa/b/9MbdM2ogagmf4UQQOr/bJ7jUutbD8/Hk1de7suVPRBplqWkLy9PcCjjT/MbkTx2lNs16pw0iARb8PIH4iHPNf41ZITCYUFRE3yVB5ht9E8JH8Kf2T2DaM3SnrFS03oi3WgSscSWGpmI8dMh/5f//oFNxr0l+Tpg6gDHPmPl6bb6OvofZmqEwF2o7wujjSZG7UwkY4Gwxfbrd0rALQwJnxVaH5q5CO/1HBdieWXrmVfmlKoqIjnhJ4LAjZhKdZ2XbqS2/+dOhCrHl+Fv3haFCMhudoY+nGqS6s4YQINyVRqrpHCHrRwOq1pwwxf7fC7I0IKsiD6g5ulPbnKlnHBHxG8mQPuhJEBKSL+c1CoAln3vmRDEaxIFdunjmpa+QvGO31UbV2hE1yyFVUIoPeV+1r8oBJvTknbY8/VXIzb5crJptADyYEWSEBOBROy0LhgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "I checked your inbox, and only one person asked us to stop contacting them.\n\n**Added to the do-not-contact list:**\n- **jonas.weber@kestrel-logistics.example:** Jonas Weber said this was the third Brightpath email this month and that they aren't interested.\n- **kestrel-logistics.example:** he also asked us to remove everyone at his company, so I added the whole domain.\n\nNone of the other five emails asked us to stop.\n\n**Emails that may need a reply from you:**\n- **Marta Kowalska (Lumen Retail):** wants a product demo for four people next Thursday at 14:00.\n- **Dana Levi (Orbit Health):** wants a call in early January about a pilot.\n- **Northwind Supply:** sent invoice INV-2291 for €4,180, due 20 December.",
+    "type": "text"
+   }
+  ],
+  "stop_reason": "end_turn",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 2080,
+   "output_tokens": 281
+  },
+  "request_id": "req_011Chu6KmP4ubkw8wtBTKaZq"
+ }
+}
