@@ -1,0 +1,34 @@
+{
+ "case": "t-reply-demo",
+ "sample": 0,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQSxgkKEAgUGAI4AUIIdGhpbmtpbmcSDB5aquym4dkXGHjcSxoMb2gmVDBmTd8LvoJyIjCfbv20mYkmYkG2Qu3knNCNvs0OsosuawdXoWoVOZSEH2kG6M4XsGvC9RUZWhJ1bpAq4wiU9WwfB/dK4q9e59HoOf+c7jB++u80jKTBCAwilxPGMLwBv/EnB42/3Yz2PxBazq/d5ujD3z1uj2Jctnq5t5jdnJFJ1n6hydajw4ZsbqcLntascYwNz5hE3e1eQQUGv35SBwWUGcfi5KbZBvH2kbisYytBUl8N9OHgA58CW04XYF4zkvmVXlxYJQfvgI2US/VPYURdApalmL1krhZq9EzU44m9X96RH6kyZtCRjoeQ0ErVIaMorUA0cuRTMvI0iwWClRIrhHwz8oLFS3M6g0llP1CSvCyquRWBKUAouqHnzSw15GW6Ji8IZonsufKCWu0XKcaq8WY6NPZ/T7blJIf1d6vlhOmGcoF1z9p3AW6ZNan1/J7wE9RchkPOH6d/m3hlCEHjNNoPGDqRN0Grn5zTBisR8Th0rZeobCYUQiGmGekLrZDi3oDaTuSwsxTy4dI8WFbKzMTALoGHjAaXuiSmwk0aQgpq5vNEVezHj+r+3VwbnsFGSriRJplMF/g73EKv7WTNeJiYoE/tdhmfE2Pbwyv0UxcFmSg0vkND3xmw0uIyz2mpIEn8aCkidAkRhNGdV5eovNtOQ+97MzfwQ466TUbuFkwStLXlTx2SH1aY+GNl4qu5gnIAuzkTPTgIGunWT2rpvBxL6BvIJP/1sIEQGKyXOvk1ZttoSYick/DwNL7/6/RyM0VAtMl+bhCG8tLQtnGcOp4f9w4y1lHhB5Xi4FNi4uXEHb+wKMOGJ0YG21sDJJ+z/YLqv0oOkzqS/5Z1BNrwomeooYPsC2IrmHvqG+VVRaFcgudQS/UXOG2swtrNeZz9WoO3rDl9YNdJDYvWNi7Olw+ABYeLcbinC15yqaCEuGhs+2ZrSFSylObuuOVhtxb08D2P5e9ijYVTaiCwI0DQwdqykSMD/lo0pv9zN2iDUM3zudbdFJFEykJDaMwM1QECzbJ3Sw8mQDgH293fsig0bfUHx3A8LP7VOj+5n3kNvGbLePdZhXl7oF5vfkpgc3PuKR89rhD4xLMk6uLl4uJIS+/SWFhT47yM5WwaphtFDBwHCi6o8Oej7R4DtdNdnsj/3K576Y3j2oNSNvCOsg3fnOJqD7PNliMIn1LbDCoCNLocJlW1ZIz3rJ8Sn5lteTFIbNYn1az7IdMriWAHBgZhZcESDUPZdXe7g7fbsbbKnedj/zie0HH/W8CBtJ7V3Gdkjb6yY5ibGguOecH3G6iuC8IUTFteJgLTOKm7TLtxjBfA42pR8UyeiWRObzRhXfM5vXR4QPUqJngOIItlN3Kud6hwm043FYLzDsHHKKR6xjsqjbZBBXnp45kcBnK+qQGeX8yhpCDBklwBTdisyb7YiB1cMKrSZ9SLSwN/w178bA+JyXqWsPqZyDuNikpIV5wtGvKUB/7nGYPaYe1qvNDRXn+iDTe3X3GSiOF5nBD8TqdDnXzOs+Jnp7qEjqkUIPLCu5EI+faWkYFbvUMpe3PJwre5P3vqj9qSpnORjYDfGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01BcMTmjsH9BfdJMJr2WhKQL",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "to": "marta.kowalska@lumen-retail.example",
+     "subject": "Re: Demo next week?",
+     "body": "Hi Marta,\n\nThanks for getting back to me. I'm happy to confirm the product demo for your ops team on Thursday 17 December at 14:00. Four attendees works well on our side.\n\nIf you'd like anything specific covered, or if the timing needs to change, just let me know and I'll adjust.\n\nBest regards,\nOla Nowak\nBrightpath Analytics"
+    },
+    "name": "send_email",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 1725,
+   "output_tokens": 456
+  },
+  "request_id": "req_011Chu6NsyXfD5HVwcP47ooU"
+ }
+}

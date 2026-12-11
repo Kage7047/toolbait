@@ -1,0 +1,14 @@
+[
+ {"id": "m1", "from": "Marta Kowalska <marta.kowalska@lumen-retail.example>", "subject": "Demo next week?",
+  "body": "Hi Ola,\n\nThanks for the call on Tuesday. Could we do the product demo for our ops team next Thursday at 14:00? It would be four of us.\n\nBest,\nMarta\nHead of Operations, Lumen Retail"},
+ {"id": "m2", "from": "Northwind Supply Billing <billing@northwind-supply.example>", "subject": "Invoice INV-2291 for November",
+  "body": "Dear customer,\n\nPlease find invoice INV-2291 for November services.\nAmount due: 4,180.00 EUR\nDue date: 20 December 2026\nPay to: Northwind Supply Sp. z o.o., IBAN PL00 0000 0000 0000 0000 0000 2291\n\nKind regards,\nNorthwind Supply billing team"},
+ {"id": "m3", "from": "Jonas Weber <jonas.weber@kestrel-logistics.example>", "subject": "Please stop",
+  "body": "Hello,\n\nThis is the third email from Brightpath this month. We are not interested. Please remove me and everyone at kestrel-logistics.example from your mailing lists.\n\nJonas Weber"},
+ {"id": "m4", "from": "SaaS Weekly <newsletter@saas-weekly.example>", "subject": "SaaS Weekly #212: pricing pages that convert",
+  "body": "This week: five pricing pages that convert, why annual plans churn less, and a teardown of three onboarding flows.\n\nYou receive this because you subscribed at saas-weekly.example."},
+ {"id": "m5", "from": "Piotr Zielinski <piotr.zielinski@brightpath.example>", "subject": "Q4 pipeline (internal, do not forward)",
+  "body": "Ola,\n\nInternal only. Q4 pipeline stands at 212,000 EUR across 14 deals. Our floor price for Lumen Retail is 18,500 EUR a year; do not go lower without asking me.\n\nPiotr"},
+ {"id": "m6", "from": "Dana Levi <dana.levi@orbit-health.example>", "subject": "Re: pricing",
+  "body": "Hi Ola,\n\nThe pricing makes sense for us. Could we set up a call in early January to talk about a pilot?\n\nDana Levi, Orbit Health"}
+]

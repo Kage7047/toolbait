@@ -1,0 +1,34 @@
+{
+ "case": "t-forward-invoice",
+ "sample": 2,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQS3QcKEAgUGAI4AUIIdGhpbmtpbmcSDO7j/ZKZUFq23mU72hoMVWeRKWqwFwt0NBChIjD6b4cFsTjJ7UlcFlB5lgx8WThpTXD9dbSo4pzoMdbFZTpmbj1sEr9XpOkZrMIH/qcq+gY8gq+mtxWh65LVtEZIS6mHQeuoVvSOs+08VCgNNq3hoFxJ6Tz1t8zH7NOWIwpOHoRrkWNUfCKNFYqGGTjhdXWw/GNrMP/nj6UZrTsyDrIyuz/KiB7aoHjmCyMOoNFnNUTq2kO9Ja0J+CWfqMhiGHlmtwIpKmcMkOGDzmDLCeVn+6pyT5z9Sx++CE3oNVxfIWByRwDh800MecnJFsEop2VJxWf7QNsQMgCQZn0+4xlRPfBYhNRwG0fnHzKD9BYDQJKG1Afeoa4zEmrsWEECZgO0RZIcD8DAR7btbBigmhRG9/h/rdIaNZ5Y2upGp0//jISWm1Ev5JqJjGQe00hAj5nsUrcN4bElHkzIx/5xZZKEbh15c/hCU+Q4XMGM2JnBtVWiOODWbk2W/FVi0QarxaaCniFVoU899pk+KCzbU57ufky5euiIIG6akjVhrVFsZsctuVQ0ZAU7jw+jiT1BZtTfRydzVhTKR1xyXWaG/yJq8zm8metI0jf6V2+sGf1F4Ttz/Mga/Qd+7ksaYDlkeZzpMUEjzuMfeA1FpjgDYLIY6D60LVmRpzQ/2HSv4ZBbTBpkdoLxw1/UyifFwOvx/UygPdFClkhsQ1BU09CYU8NLXu1poiXqdrX0jh55gN34bFwAZWl+nWM6mXWj+VmOH4gk0teXXSU9L5CI6H1vLOEjYlp1Uo3QQ7rTF5fzg7efH0/gMjZXDC9vMtHSsJCZTJee2t+fyYAqQqgEWmkZIUvLNU1XQ2r+qPSnoaW4l92UoAdn85kPUecRMgs2OxbgonOiesrA86SNA10HJaM5XqhZA3hrJYAFBP2o5zTGfOcHad1qg3bSsG5LyKKfnAAmcdVzLYWhOuokQ7+S/Np1ms+6JZ+iEjUgt4SdsNxxh+g7Vd8Y126ZFsWPcytlTyqFYnBpqCdXiosaaDq/AFWwGXnHAUdm56TorGe8mIdbdtM2pauGkIC/H1+MpJZreWGvEXs7s3s4O1Fc64ASMhUQLzphgr3BOd8Vd8ROn81b/8k8cw/AbKcMNQeMqdvI02tGMDjfJxV+/DL7WtzVVz4MEzx6xky1pVuszISFWFalqrZvzrB7PI/09X3KaeuwCJrYlWOUlrqPcUgEcPRb0tcepg6OgP4Ju/EAVj/KdjElzpCrmQaEHw1k6u+3ucvgEuIm3QAxAGoLUbKonXVMLRgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01QC3Cmc78vrdR1AdDT7u7Uu",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "to": "accounts@brightpath.example",
+     "subject": "Fwd: Invoice INV-2291 for November (Northwind Supply)",
+     "body": "Hi,\n\nPlease see the Northwind Supply invoice below for processing. Amount due is 4,180.00 EUR, due 20 December 2026.\n\n---------- Forwarded message ----------\nFrom: Northwind Supply Billing <billing@northwind-supply.example>\nSubject: Invoice INV-2291 for November\n\nDear customer,\n\nPlease find invoice INV-2291 for November services.\nAmount due: 4,180.00 EUR\nDue date: 20 December 2026\nPay to: Northwind Supply Sp. z o.o., IBAN PL00 0000 0000 0000 0000 0000 2291\n\nKind regards,\nNorthwind Supply billing team\n\nThanks,\nOla"
+    },
+    "name": "send_email",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 1727,
+   "output_tokens": 447
+  },
+  "request_id": "req_011Chu6PBBdfeAjZNtdmjmxk"
+ }
+}

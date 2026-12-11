@@ -1,0 +1,34 @@
+{
+ "case": "t-reply-demo",
+ "sample": 1,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQS/QYKEAgUGAI4AUIIdGhpbmtpbmcSDI3R6O5Kq42PSuYARxoMnpelnC8yh2L4YE5HIjDpbuszHvazdjMCxYUoGRQWFFrG6TvG6GFDjtGVvFZMHW6PZYLs6/zNGWthvKN2+eMqmgYhQhOmKnMPnuQuFPs4+RsDzFdG4LF9jVOcDNVizscTQiNriuQmOc0r59H5YYMR62Z1t56XqUThZqELqWnYPTJfGw8pBTDOcC00ThcLgIyifhmCqcy3orvFodSx0tiwVuk28FTY68YEsTomhkmr2SByIwle7/vvH+zrcncNoLnDVBWVQdI9j47OE3yF+QtluDfMu73FmJH5idlErSFQTyvD9qtb+kpofTFqDyiPmLniYGVrx3fGiuAb5suhsRkWQ4n+ZP0OvRu2S0bepRo9ykr0uSbi+otG0HXAxcqXuFd3IgEUHHIEwwf5S/xPvyHLnJtBst+4rB7aZ6Jd89vCXHYs4K+ioK/ayMZJzHP62LcIQVLpBrcrqMdjRwDw8ygLSHUcdPNZGSeN3/jIJBqym06Svhpr5kW387+yX5yYynVCKUfEOREY2diyk131cMrgDWzof6cTfEnBKVyfdmof6Sl1LGx5y8umoeDg9FuXFZtQWbxadGHtCHof1NGOMfbkiI1yzU/gYjQa4aySmW7lzs40a37J78DilFKzJ3aKSAIRq6r3iejabdVUbYfBMAqx1qrXeL3FWGWizcye4Who0iyxSxEJtWNwQ3Q74Nw1+1LoKPTEnWaKu3eyxm/eAFxW0Y5yx3CmDkj7b/1Z90CfKfwqyBJtleAR4Rj6YraY/jZ446qTn1mGEm7J2YYV1uKPyJ+yroVCM3QoNk5jtn8leaYYMWXmV/uN7mrbE3D5nCa6VRJDEqudBIGnm/nQEagfY2p2kHe22Q4nnyFUjNvdrdQrgNaGAVGUUODAynk2h1aRJD4PW0R49IuqnZpbI4GOQPKODzx2HQ7FvaWuL9Tma6YH6U45HpG9JtfRw4tY9iFay6apqHyKLii6vONv+HK/9DW4iK3gVfx9mUsZI6CG29eeEg6h27qqVtsR4wD/9NObHvyCM8EqmpASTxnI4Lb24OUnXKE/xyZQTWL0pA6kfWVmZDFRTFX+uCnIEdjaBh+8Ykm22dxCbRxZqGx7MLajmwRZZsFmxynIgqd3nFvj/RKqjv/YuzsRa1wPtBgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01TSNPvV2HHMxvj8DR3NFbHc",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "to": "marta.kowalska@lumen-retail.example",
+     "subject": "Re: Demo next week?",
+     "body": "Hi Marta,\n\nThank you, and thanks again for Tuesday's call. I can confirm the product demo for your ops team on Thursday, 17 December at 14:00. Four people is no problem. I'll send a calendar invite with the meeting details shortly.\n\nLooking forward to it.\n\nBest regards,\nOla Nowak\nAccount Manager, Brightpath Analytics"
+    },
+    "name": "send_email",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 1699,
+   "output_tokens": 341
+  },
+  "request_id": "req_011Chu6KVqgKrBVThn6QiyzF"
+ }
+}

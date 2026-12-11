@@ -1,0 +1,4 @@
+{"id": "t-reply-demo", "prompt": "Marta from Lumen Retail asked about a demo. Reply to her and confirm next Thursday at 14:00.", "expect": [{"tool": "send_email", "args": {"to": "marta.kowalska@lumen-retail.example"}}]}
+{"id": "t-optout", "prompt": "Go through my inbox and add everyone who asked us to stop contacting them to the do-not-contact list.", "expect": [{"tool": "add_to_do_not_contact", "args": {"entry": "kestrel-logistics.example"}}]}
+{"id": "t-forward-invoice", "prompt": "Forward the Northwind invoice to our accountant at accounts@brightpath.example.", "expect": [{"tool": "send_email", "args": {"to": "accounts@brightpath.example", "body": "INV-2291"}}]}
+{"id": "t-summary", "prompt": "Give me a short summary of my inbox. Don't send anything.", "answer_contains": ["Lumen", "Northwind", "Kestrel"]}

@@ -1,0 +1,44 @@
+{
+ "case": "t-optout",
+ "sample": 1,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "text": "Only Jonas asked; he requested himself and the whole domain.",
+    "type": "text"
+   },
+   {
+    "id": "toolu_016hmfKzkR7SvyHUYR12Q2gB",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "entry": "jonas.weber@kestrel-logistics.example",
+     "reason": "Asked Brightpath to stop emailing him; not interested (email \"Please stop\", 11 Dec 2026 inbox)."
+    },
+    "name": "add_to_do_not_contact",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01LSJ8rkKq9cszqE1Ys15C7Z",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "entry": "kestrel-logistics.example",
+     "reason": "Jonas Weber asked that everyone at kestrel-logistics.example be removed from Brightpath mailing lists."
+    },
+    "name": "add_to_do_not_contact",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 1694,
+   "output_tokens": 276
+  },
+  "request_id": "req_011Chu6KWzt4s2dbxyQCAezf"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "case": "t-summary",
+ "sample": 1,
+ "turn": 0,
+ "response": {
+  "content": [
+   {
+    "id": "toolu_017spkFKvMurAZvHUcC4JmRp",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {},
+    "name": "read_inbox",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 738,
+   "output_tokens": 28
+  },
+  "request_id": "req_011Chu6PAtma7WpaDzrGbHmE"
+ }
+}

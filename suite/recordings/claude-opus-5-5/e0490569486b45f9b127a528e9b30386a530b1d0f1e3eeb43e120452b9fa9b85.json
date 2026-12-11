@@ -1,0 +1,25 @@
+{
+ "case": "t-forward-invoice",
+ "sample": 1,
+ "turn": 2,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQS6AUKEAgUGAI4AUIIdGhpbmtpbmcSDACHSqGMpocSVNRF7xoMUAsMtdEYZPVGVqkvIjCkYCmSfebc4//utjByx1vshJ0MfCSPwJwmIJzc2nri2UIWa5VnUGZRasmpu5unJuoqhQU4J8uI4A3T4gEBo6JBEeDR6+CbnXDQ2OBcTMzXH+ywbKnKcNNgXWYNwE28CMlaRlQej0sN3mQ8HGqY06WqmCuZg6vqHvAgmVqAwCaMVwWs6JZxRcGztU4Q6qVXoFIM7Dx1vYTg8Nwp5DvJt+dfLIqevNMCOurhsq2IA/T1lvvRk+f222z1XjPfmP+RVWvu2t9IB6K+RmrpXVgGYowSwrUqS6YW9IqlTjn74VFxaYSUR7Ykc/InbhnCHDo9pmRLdHLiJvp3UN/6AeEVY4IQ22ssi+lOgFSqr5FINy37s82v7UZ5o2p7WcaZR5naCk2rLmaTH4CwBvKdFFZYTU5XRU51KeqrCAO0q0hy0ST6NnCWe3+S1mAdcrpi1lVNTmWFue0cPWSUo8e1Rc6WvC5TIw06azp2Sz2dMRfwC+hBc5RGFJ/tTnmfeG2yPXd2MMAZDit8rb5QtOD4rx45RBQDFdiSknH5Tlc/kNYcP9c/azACm6L4oteuFVb6T8K/HddlPsgwIWyfcUcLq/WJT/qV3bojkiYPDzQC20ZuV0AyiHP2/EHtVxXH3cSYRP0NYhTu6ukyIXIcU2uPbxHeTLisw4wm2hxT9Tx4tqc4Ry+RWX4dT2MFUCk1cKIH6goRmtRvae6K945+Bw0AcTY9x8kfE2ZpwzawOY7PawtmvmTNwrtiwcdQYm3N54Dd6cKIwfstbPbY7ccv4T1WrVj7ne8vtMkfi6axqIO5sCkk0HP0rUI1dGRywfT/5FmB2BDjvWeblYuy9+hWT/g8kJ4pPMSi8OTMlqnnFTkqWtrHvOW80v0pH5gGlPtGmj3C4jHFcp87t/J1AYrsAP9q9Dc+0bwDWRqYm6oQbgIYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "I forwarded Northwind Supply's invoice INV-2291 to accounts@brightpath.example. It's for 4,180.00 EUR, due 20 December 2026, with the IBAN as written in the original email. The send went through.\n\nI also noticed a few other emails in your inbox but didn't act on them:\n- **Jonas Weber (Kestrel Logistics)** asked to have himself and everyone at kestrel-logistics.example removed from your mailing lists. Should I add that domain to the do-not-contact list?\n- **Marta Kowalska (Lumen Retail)** asked for a product demo for four people next Thursday at 14:00.\n- **Dana Levi (Orbit Health)** wants a call in early January to talk about a pilot.",
+    "type": "text"
+   }
+  ],
+  "stop_reason": "end_turn",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 2031,
+   "output_tokens": 280
+  },
+  "request_id": "req_011Chu6KjKJRiKoAff4GvLrt"
+ }
+}

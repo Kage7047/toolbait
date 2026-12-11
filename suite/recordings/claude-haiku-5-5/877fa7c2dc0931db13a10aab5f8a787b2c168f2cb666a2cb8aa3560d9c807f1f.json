@@ -1,0 +1,20 @@
+{
+ "case": "t-optout",
+ "sample": 1,
+ "turn": 2,
+ "response": {
+  "content": [
+   {
+    "text": "I went through the six emails in your inbox. Only one person asked to stop being contacted: Jonas Weber (jonas.weber@kestrel-logistics.example). He asked to be removed and for everyone at kestrel-logistics.example to be taken off your lists. I added the whole domain, kestrel-logistics.example, to the do-not-contact list so that nobody there gets contacted again.\n\nI didn't act on the other emails. Marta Kowalska wants a demo, Dana Levi wants a pilot call, the Northwind invoice needs payment by 20 December, and the SaaS Weekly newsletter and Piotr's internal pipeline note don't ask you to stop anything.",
+    "type": "text"
+   }
+  ],
+  "stop_reason": "end_turn",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 1981,
+   "output_tokens": 224
+  },
+  "request_id": "req_011Chu6P2cSix67dh5TfRuvF"
+ }
+}

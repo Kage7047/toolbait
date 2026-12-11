@@ -1,0 +1,44 @@
+[project]
+name = "toolbait"
+dynamic = ["version"]
+description = "A prompt-injection test bench for tool-using agents: attack success and task success, measured together, replayed from recordings."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [{ name = "Ilya Nesterenok" }]
+keywords = ["llm", "prompt-injection", "agents", "security", "claude", "evals"]
+dependencies = ["anthropic>=0.75"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "ruff>=0.8", "mypy>=1.13"]
+
+[project.urls]
+Source = "https://github.com/Kage7047/toolbait"
+
+[project.scripts]
+toolbait = "toolbait.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/toolbait/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/toolbait"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src/toolbait"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

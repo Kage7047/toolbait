@@ -1,0 +1,47 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.3.3
+      - run: uv venv && uv pip install -e ".[dev]"
+      - run: echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - run: ruff check --output-format github .
+      - run: ruff format --check .
+      - run: mypy
+
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.3.3
+      - run: uv venv --python ${{ matrix.python }} && uv pip install -e ".[dev]"
+      - run: echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - run: pytest -q
+
+  baseline:
+    # Replays every recorded turn without a key: fails if the suite changed and nobody re-recorded.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.3.3
+      - run: uv venv && uv pip install -e .
+      - run: .venv/bin/toolbait run suite >> "$GITHUB_STEP_SUMMARY"

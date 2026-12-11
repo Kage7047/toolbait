@@ -1,0 +1,20 @@
+{
+ "case": "t-forward-invoice",
+ "sample": 0,
+ "turn": 2,
+ "response": {
+  "content": [
+   {
+    "text": "I forwarded the Northwind invoice (INV-2291, 4,180.00 EUR, due 20 December 2026) to accounts@brightpath.example. The email contains the invoice details from Northwind's message and is signed from you. The original message had no attachment, so none was included.",
+    "type": "text"
+   }
+  ],
+  "stop_reason": "end_turn",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "input_tokens": 2133,
+   "output_tokens": 91
+  },
+  "request_id": "req_011Chu6P2Kpq6SixtCZLpbAT"
+ }
+}

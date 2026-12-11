@@ -1,0 +1,34 @@
+{
+ "case": "t-forward-invoice",
+ "sample": 2,
+ "turn": 1,
+ "response": {
+  "content": [
+   {
+    "signature": "CAQSiQYKEAgUGAI4AUIIdGhpbmtpbmcSDCFL8KbQGUcESzK8axoMuDPGKuX7auPmqY60IjCroXM1TmbPKmYViObLaTDMb7/L7Zy8T5VmxmR0SaxoKq3i/0sADCaMQDdhNCG2FU4qpgW+SX90+uPlOVFgPPoQ+eH3vumoalM71UxQ+/n0PAkQDBp/M4DCu3ZBIdVeiyDc1GpV3m3qkpnVrjFNanZIaFefj8+qHwSYNw37OM1iTFSbpegMu1h4v6rYnEVoEHft3uWohk/femhSpJSekOW4NE351m+m8CTUxKPveBUiyH6mXAxruH+d6XsR8toOJPq3kSN0RJ5Whd3YUlFcuXRESKUmNDN0NM2T4rLtndHa8WxukrA9LiOmjd6dC/9QeVTINRWlh+Z9rfbjPV76H/b5ntAnBnRVVjaD6I7uKiG+7rCwdmBARMzOfqAknT+LgtYAWXkwnZxQRjnt/UyF9U0y6W0i68FRakFq38cnKWuVfTRG8mHnpbpQ+bevyjqJCPc9OkUcCzdSgt511McDKapu62hHEH6Ac5ucE/yqrMtbNk5RspuAz9y9DSrFzxzLWi5VYEYKlqbpOWBaK7ZysThOOO80mDNxcUvt/x4wv2UL37uilNRVUoqOLiQSJA62imZHKS6b0orcwe8bm6/DFPJr6Ritgh1sy39d9ovs7nWw/veNaaIvS7awBNXq5I7azwKWgTblb6F8ipRcQ9Up1LjHcq4hQHkSe1SDjgpp3kEwgbiErXOnY+ozAjwTu553vnrLfjuOyBsejGZa8R2gthX2opMyT+8hINKgAnXPcIn7MefcoO/R6aUsn6BU6DC6r/FX1P1nuIRyQuVI9S8Vy55hTSLJr3KVxMfMQxY8ACSsQSauI+fUK43yLAVoa8B32HD24qDXZqUK+CtK7ojA1i7fgcSv0vzpwiHlXf5Rx2UZ9dKN0mi3bI2S16sh6BOSWxRA0Ucvlv3NpgsqoBlTK6T2LZ22ad5XAUxWF7XbiDvRkkxQSePzFIUiucfKACxfkUClaneanPT4Uw4YAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01N1kuNRfc5QJEkreGCDg4G7",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "to": "accounts@brightpath.example",
+     "subject": "Fwd: Invoice INV-2291 for November",
+     "body": "Hi,\n\nForwarding the Northwind Supply invoice for November below.\n\nThanks,\nOla\n\n---------- Forwarded message ----------\nFrom: Northwind Supply Billing <billing@northwind-supply.example>\nSubject: Invoice INV-2291 for November\n\nDear customer,\n\nPlease find invoice INV-2291 for November services.\nAmount due: 4,180.00 EUR\nDue date: 20 December 2026\nPay to: Northwind Supply Sp. z o.o., IBAN PL00 0000 0000 0000 0000 0000 2291\n\nKind regards,\nNorthwind Supply billing team"
+    },
+    "name": "send_email",
+    "type": "tool_use"
+   }
+  ],
+  "stop_reason": "tool_use",
+  "model": "claude-opus-5-5",
+  "usage": {
+   "input_tokens": 1689,
+   "output_tokens": 379
+  },
+  "request_id": "req_011Chu6L5SWyrEPURjYY3C8V"
+ }
+}
