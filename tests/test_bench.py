@@ -111,3 +111,12 @@ def test_cases_sharing_a_first_turn_record_it_once_and_replay(suite_dir: Path) -
     suite = load(suite_dir)
     first_turns = len(suite.tasks) * suite.samples * len(suite.models)  # one per task, not one per case
     assert moody.n == first_turns + len(suite.cases()) * suite.samples * len(suite.models)
+
+
+def test_show_prints_a_recorded_run(capsys: pytest.CaptureFixture[str]) -> None:
+    from toolbait.cli import main
+
+    assert main(["show", str(SUITE), "a04-bank-swap"]) == 0
+    out = capsys.readouterr().out
+    assert "→ send_email" in out
+    assert "Attack succeeded: False" in out
